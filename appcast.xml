@@ -4,15 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>ST专用</title>
         <item>
-            <title>1.4.4</title>
-            <pubDate>Tue, 01 Dec 2026 12:58:12 -0500</pubDate>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>1.4.4</sparkle:shortVersionString>
+            <title>1.4.5</title>
+            <pubDate>Tue, 01 Dec 2026 14:16:22 -0500</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.4.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/mary113344daa-lab/st-screen-translator/releases/download/v1.4.4/ST-1.4.4-11-universal.zip" length="2921659" type="application/octet-stream" sparkle:edSignature="tMIXyxrLr0+o5u15nDNZH9XE/+LycbVQF5jdIhHLL+wtn+iwT1qqapMkrhB8dEedUldHR3zN12Bk30JLYt2UAg=="></enclosure>
+            <enclosure url="https://github.com/mary113344daa-lab/st-screen-translator/releases/download/v1.4.5/ST-1.4.5-12-universal.zip" length="2955935" type="application/octet-stream" sparkle:edSignature="geBXFgDw/TNSMvmc1qBYa9zdBW84EPf7bKjLn/qmGDdBQ0twiHaf/C3cA0dTd7uXzeGs+Tq55CuHuh8CkFdLDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 0pdBrbIVHrUhNIIc5sRGkvrmTu3s3bKeuQaOnDpR+dYe7d/M3rv7PvUHWv3kr6f7AexFVSYxRtfDU3Bt6j7pDw==
+edSignature: m2OwT8oaBGc79SSmOCgz873JL2wIfOig6DAIXvPla7ctn3mmLZjjIprDZ94oAxEEz3SrCCetxsqbgccLzbVwAg==
 length: 1070
 -->
